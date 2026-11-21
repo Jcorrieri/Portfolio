@@ -166,7 +166,8 @@ a:focus-visible {
 .intro {
   position: relative;
   min-height: min(600px, calc(100svh - 76px));
-  padding-top: 3.75vh;
+  padding-top: 4vh;
+  margin-top: 2vh;
   padding-bottom: 36px;
   display: flex;
   flex-direction: column;
@@ -890,7 +891,7 @@ a:focus-visible {
 
   .intro {
     min-height: min(540px, calc(100svh - 64px));
-    padding-top: 3vh;
+    padding-top: 6vh;
     padding-bottom: 27px;
   }
 
